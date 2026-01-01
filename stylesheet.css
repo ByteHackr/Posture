@@ -1,0 +1,30 @@
+.secposture-panel-label {
+    padding: 0 4px;
+    font-size: 16px;
+}
+
+.secposture-green {
+    color: #2ecc71;
+}
+
+.secposture-yellow {
+    color: #f39c12;
+}
+
+.secposture-red {
+    color: #e74c3c;
+}
+
+.secposture-status-popup {
+    font-weight: bold;
+    padding: 4px 8px;
+}
+
+.secposture-report-popup {
+    font-family: monospace;
+    font-size: 11px;
+    padding: 8px;
+    max-width: 400px;
+    white-space: pre-wrap;
+}
+

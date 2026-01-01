@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="posture">
+  <schema id="org.gnome.shell.extensions.posture" path="/org/gnome/shell/extensions/posture/">
+    <key name="position" type="s">
+      <default>'right'</default>
+      <summary>Panel Position</summary>
+      <description>Position in panel: 'left', 'center', or 'right'</description>
+    </key>
+    <key name="update-interval" type="i">
+      <default>30</default>
+      <summary>Update Interval</summary>
+      <description>How often to refresh security checks (in seconds)</description>
+      <range min="10" max="300"/>
+    </key>
+  </schema>
+</schemalist>
+

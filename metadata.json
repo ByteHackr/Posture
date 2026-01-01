@@ -1,0 +1,11 @@
+{
+  "name": "Posture",
+  "description": "A top-bar indicator showing system security status: Secure Boot, disk encryption, firewall, SELinux/AppArmor, and uptime",
+  "uuid": "posture@posture.github.io",
+  "shell-version": ["45", "46", "47", "48", "49"],
+  "url": "https://github.com/ByteHackr/Posture",
+  "version": 1,
+  "settings-schema": "org.gnome.shell.extensions.posture",
+  "gettext-domain": "posture"
+}
+
